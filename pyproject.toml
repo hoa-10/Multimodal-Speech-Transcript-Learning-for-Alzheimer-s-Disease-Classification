@@ -1,0 +1,20 @@
+[project]
+name = "alzheimers-mm"
+version = "0.1.0"
+description = "Multimodal speech-transcript learning for Alzheimer's detection"
+requires-python = ">=3.10"
+dependencies = [
+  "torch",
+  "torchaudio",
+  "transformers",
+  "pandas",
+  "scikit-learn",
+  "pyyaml",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

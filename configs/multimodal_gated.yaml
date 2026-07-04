@@ -1,0 +1,24 @@
+data:
+  manifest_path: data/processed/adress_train_manifest.csv
+  audio_sample_rate: 16000
+  max_audio_seconds: 30
+  max_text_length: 256
+
+model:
+  text_model_name: roberta-base
+  audio_model_name: microsoft/wavlm-base-plus
+  fusion_dim: 256
+  fusion_heads: 4
+  dropout: 0.2
+  freeze_text_encoder: false
+  freeze_audio_encoder: false
+  use_mmse_head: false
+
+training:
+  output_dir: outputs/runs/multimodal_gated
+  seed: 42
+  epochs: 8
+  batch_size: 4
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  mmse_loss_weight: 0.2
